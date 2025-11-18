@@ -1,0 +1,8 @@
+patches:
+  - path: 0001-fix-include.patch
+    sha256sum: db09f6aca9f5583e29a2ce7ec13d645c08e67ae232c3d70b48ce8bb481ce585b
+    module: lely-canopen
+    author: Obi-Wan Kenobi
+    email: obiwan@jedi.org
+    date: 2025-11-18
+    apply-command: git apply
