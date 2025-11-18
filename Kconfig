@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config LELY_CANOPEN
+	bool "Lely CANopen support"
+	depends on CAN
+	help
+	  Enable Lely CANopen protocol stack.
+
+if LELY_CANOPEN
+
+config LELY_CANOPEN_NODE_ID
+	int "CANopen node ID"
+	range 1 127
+	default 1
+
+endif
